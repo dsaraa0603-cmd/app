@@ -1,7 +1,7 @@
 export const SectionSecond = () => {
   return (
     <div className="pt-[32px] pl-[48px] pr-[48px] mb-[100px]">
-      <div className="border-b-[1px] border-[#ECE8E0] border-t-[1px] mt-[64px] mb-[50px] text-[black]  pt-[80px] pb-[48px] max-w-[1280px] m-auto">
+      <div className="border-b-[1px] pl-[48px] border-[#ECE8E0] border-t-[1px] mt-[64px] mb-[50px] text-[black]  pt-[80px] pb-[48px] max-w-[1280px] m-auto">
       <span className="font-bold text-[11px] text-[#A04028] tracking-[1.1px]">
         THE CURATORIAL INTENT
       </span>
