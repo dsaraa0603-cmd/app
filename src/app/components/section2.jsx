@@ -1,11 +1,11 @@
 export const SectionSecond = () => {
   return (
     <div className="pt-[32px] pl-[48px] pr-[48px] mb-[100px]">
-      <div className="border-b-[1px] border-[#ECE8E0] border-t-[1px] mt-[64px] mb-[50px] text-[black]  pt-[80px] pb-[48px]">
+      <div className="border-b-[1px] border-[#ECE8E0] border-t-[1px] mt-[64px] mb-[50px] text-[black]  pt-[80px] pb-[48px] max-w-[1280px] m-auto">
       <span className="font-bold text-[11px] text-[#A04028] tracking-[1.1px]">
         THE CURATORIAL INTENT
       </span>
-      <h2 className="font-['Newsreader'] text-[40px] tracking-[-0.6px] leading-12 mt-[16px] mb-[16px]">
+      <h2 className="font-['Newsreader'] text-[40px] tracking-[-0.6px] leading-12 mt-[16px] mb-[16px] ">
         “The Monograph is an independent <br />
         publication exploring design, culture, and <br />
         enduring ideas. Written with clarity, designed <br />
@@ -19,7 +19,7 @@ export const SectionSecond = () => {
         for lifetime reference.
       </p>
       </div>
-        <div className="flex flex-col gap-[12px] mt-[64px] pt-[48px] items-center">
+        <div className="flex flex-col gap-[12px] mt-[64px] pt-[48px] items-center text-[black]">
      <p className="text-[11px] font-['Manrope'] tracking-[1.1px]">
               CORRESPONDENCE
           </p>

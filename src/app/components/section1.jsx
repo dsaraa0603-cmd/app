@@ -1,6 +1,6 @@
 export const SectionFirst = () => {
   return (
-    <div className="pt-[32px] pl-[48px] pr-[48px] mt-[64px] text-[black]">
+    <div className="pt-[32px] pl-[48px] pr-[48px] mt-[64px] text-[black] max-w-[1280px] m-auto">
       <div className="flex place-content-between border-b-1px border-[#ECE8E0] text-[11px] border-b-[1px] border-[#ECE8E0] h-[34px]">
         <nav>INDEX CATEGORIES</nav>
         <div className="flex gap-[24px] text-[11px] h-[17px]">
